@@ -9,13 +9,13 @@
     "noEmitOnError": true,
     "skipLibCheck": true,
     "lib": ["ESNext", "dom"],
-    "baseUrl": ".",
+    "baseUrl": "",
     "paths": {
       "~/*": ["app/*"],
       "@/*": ["app/*"]
     }
   },
   "include": ["app/**/*"],
-  "files": ["./references.d.ts"],
+  "files": ["references.d.ts"],
   "exclude": ["node_modules", "platforms"]
 }
